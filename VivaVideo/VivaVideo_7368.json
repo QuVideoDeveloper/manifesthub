@@ -1,0 +1,11 @@
+{
+  "product_name": "VivaVideo",
+  "build_number": "7368",
+  "build_type": "build_adhoc",
+  "version": "9.39.5",
+  "time": "2026-12-07_10_38",
+  "branch": "origin/9.39.5_ai_mv_and_video_editor",
+  "download_path": "http://192.168.1.134:8888/VivaVideo/9.39.5_build_adhoc_7368_2026-12-07_10_38.ipa",
+  "jenkins_path": "http://192.168.1.134:8080/job/VivaVideo-AdHoc/7366/",
+  "changelog": "引擎包:N/A\\n [songjunling] [build][AI-MV入口与操作链路-20261116] 锁定四个组件最新提交\\n [songjunling] [build][AI-MV入口与操作链路-20261116] 更新XYVivaSwiftFeature锁定提交\\n [songjunling] [build][AI-MV入口与操作链路-20261116] 推送组件引用远端分支并更新组件锁定提交\\n [songjunling] [build] 更新 XYVivaSwiftFeature 锁定提交\\n [songjunling] [build] 按远端分支重建 Pod 锁定信息\\n [songjunling] [build] 更新 9.39.5 版本并锁定 AI MV 修复\\n [songjunling] [build] VivaVideo 提测包接入 Matrix 高地址修复\\n [songjunling] [build] AI MV 与 AI 视频编辑提测组件改用分支并更新 AppKey\\n [songjunling] [build][AI-MV入口与操作链路-20261116][AI视频编辑功能-20261119] 固定 iOS 提测组件版本\\n [songjunling] [feat][AI视频编辑功能-20261119] 接入 AI 视频编辑页面路由"
+}
