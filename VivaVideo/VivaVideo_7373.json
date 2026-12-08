@@ -1,0 +1,11 @@
+{
+  "product_name": "VivaVideo",
+  "build_number": "7373",
+  "build_type": "build_adhoc",
+  "version": "9.39.0",
+  "time": "2026-12-08_11_48",
+  "branch": "origin/9.39.5",
+  "download_path": "http://192.168.1.134:8888/VivaVideo/9.39.0_build_adhoc_7373_2026-12-08_11_48.ipa",
+  "jenkins_path": "http://192.168.1.134:8080/job/VivaVideo-AdHoc/7371/",
+  "changelog": "引擎包:N/A\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:新增Lottie动画资源文件\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新配置文件，支持AI特效\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新Podfile，更新多语言\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新Podfile"
+}
