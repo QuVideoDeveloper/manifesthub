@@ -1,0 +1,14 @@
+{
+  "product_name": "Kiva",
+  "build_number": "20261209141315",
+  "build_type": "build_adhoc",
+  "version": "1.8.0",
+  "branch": "unknown",
+  "time": "2026-12-09_14_13",
+  "download_path": "http://192.168.1.135:9000/ipas/AdHoc_20261209_141315/Kiva.ipa",
+  "jenkins_path": "http://localhost:8080/job/Kiva/492/",
+  "changelog": "No changelog available",
+  "debug_build": true,
+  "environment": "1",
+  "app_key": "1"
+}
