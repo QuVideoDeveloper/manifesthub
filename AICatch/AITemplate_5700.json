@@ -6,7 +6,7 @@
   "branch": "unknown",
   "time": "2026-12-17_14_57",
   "download_path": "http://192.168.1.135:9000/ipas/AdHoc_20261217_145700/AITemplate.ipa",
-  "jenkins_path": "http://localhost:8080/job/AICatch/745/",
+  "jenkins_path": "http://localhost:8080/job/AICatch/746/",
   "changelog": "No changelog available",
   "debug_build": false,
   "environment": "0",
