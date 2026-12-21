@@ -1,0 +1,11 @@
+{
+  "product_name": "VivaVideo",
+  "build_number": "7417",
+  "build_type": "build_adhoc",
+  "version": "9.39.5",
+  "time": "2026-12-21_19_42",
+  "branch": "origin/9.39.5",
+  "download_path": "http://192.168.1.134:8888/VivaVideo/9.39.5_build_adhoc_7417_2026-12-21_19_42.ipa",
+  "jenkins_path": "http://192.168.1.134:8080/job/VivaVideo-AdHoc/7420/",
+  "changelog": "引擎包:N/A\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:更新多语言字符串\\n [songjunling] build: 接入 AI 视频编辑路由与 AI MV 前台恢复，调整 9.39.5 Pod 版本范围\\n [Mingxiao.Feng] feat:更改配置文件\\n [Mingxiao.Feng] feat:更新多语言字符串\\n [Mingxiao.Feng] feat:更新剪辑菜单栏配置文件\\n [Mingxiao.Feng] feat:更新版本号，更新AppKey\\n [Mingxiao.Feng] feat:更新Podfile\\n [Mingxiao.Feng] feat:新增URL跳转逻辑"
+}
