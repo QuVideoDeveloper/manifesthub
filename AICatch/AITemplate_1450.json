@@ -1,0 +1,14 @@
+{
+  "product_name": "AI Catch",
+  "build_number": "20261228111450",
+  "build_type": "build_enterprise",
+  "version": "2.0.0",
+  "branch": "unknown",
+  "time": "2026-12-28_11_14",
+  "download_path": "http://192.168.1.135:9000/ipas/Enterprise_20261228_111450/AITemplate.ipa",
+  "jenkins_path": "http://localhost:8080/job/AICatch/749/",
+  "changelog": "No changelog available",
+  "debug_build": false,
+  "environment": "1",
+  "app_key": "1"
+}
