@@ -1,0 +1,14 @@
+{
+  "product_name": "VimoSpark",
+  "build_number": "20261231180339",
+  "build_type": "build_adhoc",
+  "version": "2.0.0",
+  "branch": "unknown",
+  "time": "2026-12-31_18_03",
+  "download_path": "http://192.168.1.135:9000/ipas/AdHoc_20261231_180339/VimoSpark.ipa",
+  "jenkins_path": "http://localhost:8080/job/Kiva/522/",
+  "changelog": "No changelog available",
+  "debug_build": true,
+  "environment": "1",
+  "app_key": "1"
+}
